@@ -1,0 +1,31 @@
+VisualElement {
+    color: rgb(0, 0, 0);
+}
+
+.button {
+    background-image: url("project://database/Assets/Sci-Fi%20UI/_SciFi_GUISkin_/atlas.png?fileID=21300014&guid=56d84991286850f428b4e7df0cca7380&type=3#button1");
+    background-color: rgba(55, 55, 55, 0);
+    border-left-color: rgba(76, 76, 76, 0);
+    border-right-color: rgba(76, 76, 76, 0);
+    border-top-color: rgba(76, 76, 76, 0);
+    border-bottom-color: rgba(76, 76, 76, 0);
+    transition-duration: 0.2s;
+}
+
+.label {
+    background-image: url("project://database/Assets/Sci-Fi%20UI/_SciFi_GUISkin_/atlas.png?fileID=21300052&guid=56d84991286850f428b4e7df0cca7380&type=3#bar_blue1");
+    color: rgb(0, 0, 0);
+}
+
+.button:active {
+    background-image: url("project://database/Assets/Sci-Fi%20UI/_SciFi_GUISkin_/atlas.png?fileID=21300016&guid=56d84991286850f428b4e7df0cca7380&type=3#button_pushed");
+    background-color: rgba(55, 55, 55, 0);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+}
+
+.button:hover {
+    scale: 1.1 1.1;
+}

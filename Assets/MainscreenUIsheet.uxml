@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/MainscreenUI.uss?fileID=7433441132597879392&amp;guid=5ba148e9847a2f14ba87687237e8c37a&amp;type=3#MainscreenUI" />
+    <ui:VisualElement name="TitleBar" class="Title" style="flex-grow: 1; opacity: 1; top: 10%; width: 80%; height: 10%; left: 10%; right: auto; bottom: auto; -unity-background-scale-mode: stretch-to-fill; min-height: 0%; min-width: 0%; max-height: 10%; max-width: 100%; position: relative; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; flex-direction: column; justify-content: center; align-self: auto; align-content: auto; align-items: stretch;">
+        <ui:Label text="SPACE GAME" name="TitleText" enable-rich-text="true" style="height: auto; color: rgb(255, 255, 255); justify-content: flex-start; align-content: auto; align-self: center; font-size: 20%; white-space: nowrap; -unity-text-align: middle-center; max-width: 80%; max-height: 80%; flex-shrink: 1; flex-grow: 0; text-overflow: clip; overflow: hidden; transform-origin: center; scale: 1 1; flex-basis: auto; flex-direction: row; align-items: center;" />
+    </ui:VisualElement>
+    <ui:Button text="Start Game" name="StartGameButton" class="button" style="height: 10%; width: 79%; left: 10%; right: auto; bottom: auto; top: 20%; font-size: 20%;" />
+</ui:UXML>

@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/StageUI.uss?fileID=7433441132597879392&amp;guid=424d2096d6708c049a4b46faebd3f51b&amp;type=3#StageUI" />
+    <Style src="project://database/Assets/MainscreenUI.uss?fileID=7433441132597879392&amp;guid=5ba148e9847a2f14ba87687237e8c37a&amp;type=3#MainscreenUI" />
+    <ui:Label text="Victory!" name="ResultDisplay" enabled="false" class="label" style="top: 5%; left: 20%; font-size: 20%; -unity-text-align: middle-center; width: 60%; display: none; height: 10%; opacity: 1;" />
+    <ui:Button text="Next Stage" name="NextStageButton" enabled="false" class="button" style="top: 10%; left: 10%; width: 80%; font-size: 15%; display: none; visibility: visible; height: 10%; opacity: 1;" />
+    <ui:Button text="Retry" name="RetryButton" enabled="false" class="button" style="top: 10%; left: 10%; width: 80%; font-size: 15%; display: none; height: 10%; opacity: 1;" />
+    <ui:Button text="Main Menu" name="ReturnButton" enabled="false" class="button" style="top: 15%; left: 10%; width: 80%; font-size: 15%; display: none; height: 10%; opacity: 1;" />
+</ui:UXML>
